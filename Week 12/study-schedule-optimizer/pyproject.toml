@@ -1,0 +1,18 @@
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "study-schedule-optimizer"
+version = "1.0.0"
+description = "A Python application that generates optimized study schedules based on subject priorities, availability, and exam dates."
+requires-python = ">=3.10"
+dependencies = []
+
+authors = [
+    {name = "Oreoluwa Oladejo"}
+]
+
+[tool.setuptools]
+packages = []

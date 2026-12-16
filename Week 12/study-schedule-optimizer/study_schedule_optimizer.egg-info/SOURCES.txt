@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+study_schedule_optimizer.egg-info/PKG-INFO
+study_schedule_optimizer.egg-info/SOURCES.txt
+study_schedule_optimizer.egg-info/dependency_links.txt
+study_schedule_optimizer.egg-info/top_level.txt
+tests/test_scheduler.py
